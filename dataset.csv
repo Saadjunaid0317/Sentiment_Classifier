@@ -1,0 +1,101 @@
+text,sentiment
+"This product is absolutely amazing, I love it!",Positive
+"Great quality and fast delivery, very happy!",Positive
+"Best purchase I have ever made, highly recommend",Positive
+"Excellent service, the staff was so helpful",Positive
+"I am really satisfied with this experience",Positive
+"Wonderful! Everything worked perfectly",Positive
+"Super fast and easy to use, love it",Positive
+"Outstanding performance, exceeded my expectations",Positive
+"Very happy with the results, will buy again",Positive
+"This is fantastic, works better than expected",Positive
+"Good product overall, quite pleased",Positive
+"Nice quality and reasonable price",Positive
+"Pretty good experience, would recommend",Positive
+"Works well and arrived on time",Positive
+"Solid product, does what it promises",Positive
+"The quality is top notch, very impressed",Positive
+"Absolutely love this, five stars from me",Positive
+"Incredibly useful and worth every penny",Positive
+"Superb experience from start to finish",Positive
+"Really glad I bought this, no regrets",Positive
+"Perfect product, arrived in great condition",Positive
+"I am so happy with my purchase",Positive
+"Brilliant! Exceeded all my expectations",Positive
+"Highly satisfied, will definitely order again",Positive
+"Impressive quality, loved every bit of it",Positive
+"This is terrible, completely useless",Negative
+"Worst experience I have ever had",Negative
+"Very disappointed, total waste of money",Negative
+"Awful quality, broke after one day",Negative
+"Do not buy this, it is a scam",Negative
+"Horrible customer service, very rude staff",Negative
+"Product stopped working after one use",Negative
+"Extremely poor quality and bad packaging",Negative
+"Complete garbage, totally dissatisfied",Negative
+"Never buying from here again, very bad",Negative
+"Terrible, nothing works as described",Negative
+"Very slow delivery and damaged product",Negative
+"Waste of time and money, avoid this",Negative
+"So frustrating, keeps crashing every time",Negative
+"Really bad smell and low quality material",Negative
+"This ruined my day, absolutely horrible",Negative
+"Disgusting product, completely fell apart",Negative
+"I regret buying this, total disappointment",Negative
+"Zero stars, worst thing I have ever used",Negative
+"Broken on arrival and no refund given",Negative
+"Appalling quality, I am very angry",Negative
+"Complete waste, does not work at all",Negative
+"Poor design and terrible instructions",Negative
+"Extremely disappointed, avoid at all costs",Negative
+"Shocking experience, would not recommend",Negative
+"It is okay, nothing special really",Neutral
+"The product arrived as described",Neutral
+"Average quality, does the basic job",Neutral
+"It works, but nothing impressive",Neutral
+"Delivery was on time, product is fine",Neutral
+"Standard quality, meets expectations",Neutral
+"Neither good nor bad, just average",Neutral
+"The item is as shown in the picture",Neutral
+"It functions normally, no complaints",Neutral
+"Ordinary product, nothing to complain about",Neutral
+"Acceptable quality for the price",Neutral
+"It does what it is supposed to do",Neutral
+"No issues so far with this product",Neutral
+"The packaging was basic but product is fine",Neutral
+"Decent product, nothing exciting",Neutral
+"Pretty standard, as expected",Neutral
+"Works as advertised, nothing more",Neutral
+"Fair quality for the cost",Neutral
+"No problems, but nothing special either",Neutral
+"Adequate performance, does its job",Neutral
+"It arrived, it works, nothing to add",Neutral
+"Just an average experience overall",Neutral
+"Neither impressed nor disappointed",Neutral
+"Functional product, plain and simple",Neutral
+"Normal experience, nothing stands out",Neutral
+"I love the design but the performance is terrible",Mixed
+"Great price but really poor quality",Mixed
+"Fast delivery but the product was damaged",Mixed
+"The features are amazing but battery life is bad",Mixed
+"Customer service was helpful but product broke quickly",Mixed
+"Very stylish but extremely uncomfortable to use",Mixed
+"Good value for money but the instructions are confusing",Mixed
+"I like the color but it smells awful",Mixed
+"Works great at first but then slows down a lot",Mixed
+"Nice packaging but the product inside is disappointing",Mixed
+"The taste is good but the portion is too small",Mixed
+"Excellent quality but the price is way too high",Mixed
+"Love the idea but execution is very poor",Mixed
+"Super comfortable but breaks too easily",Mixed
+"Great for beginners but not for advanced users",Mixed
+"Easy to set up but hard to maintain",Mixed
+"Looks beautiful but feels very cheap",Mixed
+"Good concept but the app crashes too often",Mixed
+"I enjoyed it but it was way too short",Mixed
+"Impressive specs but heating issue is a big problem",Mixed
+"The food was delicious but service was extremely slow",Mixed
+"Excellent camera but the phone overheats badly",Mixed
+"Love the material but the sizing is very off",Mixed
+"Great customer support but product quality is poor",Mixed
+"Very powerful but too loud and annoying",Mixed
